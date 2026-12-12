@@ -1,0 +1,11 @@
+# Manually-installed packages that should NOT be reinstalled on a fresh machine
+# (bootloader/kernel/desktop internals a fresh install already handles correctly)
+efibootmgr
+mutter
+libmarisa0
+ubuntu-desktop
+ubuntu-desktop-minimal
+ubuntu-minimal
+ubuntu-standard
+# replaced by fastfetch (no longer in the Ubuntu archive)
+neofetch

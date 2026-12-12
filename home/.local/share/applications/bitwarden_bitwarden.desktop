@@ -1,0 +1,13 @@
+[Desktop Entry]
+X-SnapInstanceName=bitwarden
+Name=Bitwarden
+X-SnapAppName=bitwarden
+Exec=/snap/bin/bitwarden %U
+Terminal=false
+Type=Application
+Icon=bitwarden_bitwarden
+StartupWMClass=bitwarden
+GenericName=Password Manager
+Comment=Password Manager\n**Installation**\nBitwarden requires access to the `password-manager-service`. Please enable it through permissions or by running `sudo snap connect bitwarden:password-manager-service` after installation. See https://btwrdn.com/install-snap for details.
+MimeType=x-scheme-handler/bitwarden;
+Categories=Utility;

@@ -1,0 +1,6 @@
+# Packages: ngrok
+Types: deb
+URIs: https://ngrok-agent.s3.amazonaws.com
+Suites: bookworm
+Components: main
+Signed-By: /usr/share/keyrings/ngrok.asc

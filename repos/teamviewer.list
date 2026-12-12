@@ -1,0 +1,2 @@
+# Packages: teamviewer
+deb [signed-by=/usr/share/keyrings/teamviewer-keyring.gpg] https://linux.teamviewer.com/deb stable main

@@ -1,0 +1,18 @@
+# package	type	source	asset-regex (github only)
+# type: url = direct .deb link | github = latest release asset | manual = print a reminder
+bruno	github	usebruno/bruno	^bruno_.*_amd64_linux\.deb$
+gitkraken	url	https://api.gitkraken.dev/releases/production/linux/x64/active/gitkraken-amd64.deb
+hyper	github	vercel/hyper	^hyper_.*_amd64\.deb$
+localsend	github	localsend/localsend	^LocalSend-.*-linux-x86-64\.deb$
+mailspring	github	Foundry376/Mailspring	^mailspring-.*-amd64\.deb$
+minikube	url	https://storage.googleapis.com/minikube/releases/latest/minikube_latest_amd64.deb
+mongodb-compass	github	mongodb-js/compass	^mongodb-compass_.*_amd64\.deb$
+obsidian	github	obsidianmd/obsidian-releases	^obsidian_.*_amd64\.deb$
+openwebstart	github	karakun/OpenWebStart	^OpenWebStart_linux_.*\.deb$
+hostctl	github	guumaster/hostctl	^hostctl_.*_linux_amd64\.deb$
+zoom	url	https://zoom.us/client/latest/zoom_amd64.deb
+mysql-workbench-community	url	https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-community_8.0.42-1ubuntu24.04_amd64.deb
+gdm-settings	manual	https://github.com/gdm-settings/gdm-settings (Flatpak/AppImage releases)
+netextender	manual	SonicWall NetExtender: https://www.sonicwall.com/products/remote-access/vpn-clients
+rdwebservices-manager	manual	vendor-provided .deb (no public download)
+globalprotect	manual	Palo Alto GlobalProtect: get the .deb from your company portal

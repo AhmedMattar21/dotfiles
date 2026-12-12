@@ -1,0 +1,5 @@
+# Extra apt packages that capture.sh would not detect (kept by hand)
+# Reversal icon theme inherits from breeze
+breeze-icon-theme
+# zstd is needed to unpack the theme bundle
+zstd

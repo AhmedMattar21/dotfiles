@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+
+# 100 adjectives (sample)
+adjectives=(
+  "blue" "white" "black" "red" "green" "yellow" "purple" "orange" "silver" "golden"
+  "happy" "sad" "brave" "stoic" "gentle" "fast" "slow" "quiet" "loud" "bright"
+  "dark" "shiny" "dull" "wild" "calm" "fiery" "icy" "stormy" "rainy" "sunny"
+  "windy" "silent" "noisy" "fuzzy" "smooth" "rough" "sharp" "soft" "solid" "liquid"
+  "fragile" "strong" "mighty" "tiny" "huge" "giant" "petite" "bold" "timid" "clever"
+  "silly" "wise" "ancient" "modern" "fresh" "old" "young" "eternal" "hidden" "open"
+  "secret" "public" "ghostly" "shadow" "crystal" "iron" "steel" "stone" "wooden" "fiendish"
+  "holy" "wicked" "royal" "common" "urban" "rural" "cosmic" "lunar" "solar" "stellar"
+  "galactic" "nebula" "atomic" "nuclear" "radiant" "dusky" "misty" "clear" "frozen" "burning"
+  "fiery" "smoky" "dusty" "proud" "noble" "kind" "graceful" "fearless" "fearful" "endless"
+)
+
+# 100 nouns (sample)
+nouns=(
+  "frog" "wing" "rate" "tiger" "moon" "cloud" "hawk" "tree" "stone" "river"
+  "fox" "wolf" "bear" "lion" "eagle" "owl" "sparrow" "falcon" "panther" "dragon"
+  "serpent" "viper" "shark" "whale" "dolphin" "seal" "crab" "lobster" "spider" "scorpion"
+  "bee" "wasp" "ant" "beetle" "bug" "moth" "butterfly" "bat" "rat" "mouse"
+  "cat" "dog" "horse" "ox" "bull" "ram" "goat" "deer" "stag" "elk"
+  "boar" "hog" "crow" "raven" "rook" "jay" "finch" "robin" "swan" "duck"
+  "goose" "heron" "crane" "peacock" "phoenix" "griffin" "unicorn" "mermaid" "nymph" "sprite"
+  "ghost" "spirit" "shadow" "specter" "phantom" "wraith" "ghoul" "troll" "giant" "goblin"
+  "orc" "elf" "dwarf" "wizard" "witch" "mage" "knight" "squire" "prince" "queen"
+  "king" "emperor" "guardian" "warden" "keeper" "hunter" "seeker" "rider" "runner" "walker"
+)
+
+# Pick random
+adj=${adjectives[$RANDOM % ${#adjectives[@]}]}
+noun=${nouns[$RANDOM % ${#nouns[@]}]}
+
+# Capitalize first letter of noun
+noun_capitalized="$(tr '[:lower:]' '[:upper:]' <<< ${noun:0:1})${noun:1}"
+
+# Output
+echo "${adj}${noun_capitalized}"

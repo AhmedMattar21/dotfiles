@@ -1,0 +1,13 @@
+blur-my-shell@aunetx
+clipboard-indicator@tudmotu.com
+color-picker@tuberry
+compiz-alike-magic-lamp-effect@hermes83.github.com
+dash-to-dock@micxgx.gmail.com
+dash2dock-lite@icedman.github.com
+hidetopbar@mathieu.bidon.ca
+just-perfection-desktop@just-perfection
+notification-position@drugo.dev
+rounded-window-corners@fxgn
+show-apps-animation@omaranos.gmail.com
+tilingshell@ferrarodomenico.com
+user-theme@gnome-shell-extensions.gcampax.github.com

@@ -1,0 +1,6 @@
+# Packages: anydesk
+Types: deb
+URIs: https://deb.anydesk.com
+Suites: all
+Components: main
+Signed-By: /etc/apt/keyrings/anydesk.gpg

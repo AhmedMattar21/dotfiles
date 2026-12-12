@@ -1,0 +1,34 @@
+{
+    "workbench.colorTheme": "Tokyo Night",
+    "workbench.activityBar.location": "top",
+    "editor.minimap.enabled": false,
+    "workbench.editor.showTabs": "single",
+    "editor.fontSize": 15,
+    "workbench.iconTheme": "material-icon-theme",
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "explorer.confirmPasteNative": false,
+    "[dockercompose]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.autoIndent": "advanced",
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "explorer.confirmDragAndDrop": false,
+    "hediet.vscode-drawio.resizeImages": null,
+    "git.openRepositoryInParentFolders": "always",
+    "security.workspace.trust.untrustedFiles": "open",
+    "chat.viewSessions.orientation": "stacked",
+    "explorer.confirmDelete": false,
+    "window.commandCenter": false,
+    "workbench.layoutControl.enabled": false,
+    "workbench.browser.showInTitleBar": true,
+    "window.menuBarVisibility": "compact",
+    "claudeCode.preferredLocation": "panel",
+    "gitlens.graph.details.location": "auto",
+    "terminal.integrated.stickyScroll.enabled": false,
+    "claudeCode.hideOnboarding": true
+}

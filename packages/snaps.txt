@@ -1,0 +1,14 @@
+bitwarden
+bluemail
+code --classic
+dbeaver-ce
+discord
+drawio
+onlyoffice-desktopeditors
+postman
+smplayer
+speedtest
+steam
+telegram-desktop
+ticktick
+whatsapp-linux-desktop

@@ -1,0 +1,7 @@
+# Packages: docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: @CODENAME@
+Components: stable
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/docker.asc
