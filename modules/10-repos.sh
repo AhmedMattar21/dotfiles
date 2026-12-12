@@ -10,21 +10,25 @@ for src in "$DOTFILES"/repos/*.sources "$DOTFILES"/repos/*.list; do
 
   # Signed-By path from deb822 or one-line format
   keypath=$(grep -oP '(?<=^Signed-By: )\S+|(?<=signed-by=)[^] ]+' "$src" | head -1 || true)
-  if [[ -n "$keypath" && ! -e "$keypath" ]]; then
-    if [[ -f "$DOTFILES/keyrings/$(basename "$keypath")" ]]; then
-      run sudo install -m 0644 "$DOTFILES/keyrings/$(basename "$keypath")" "$keypath"
-    elif [[ -f "$DOTFILES/repos/$base.keyurl" ]]; then
-      tmp=$(mktemp)
-      if fetch "$(cat "$DOTFILES/repos/$base.keyurl")" "$tmp"; then
-        run sudo gpg --dearmor --yes -o "$keypath" "$tmp"
-        run sudo chmod 0644 "$keypath"
+  # Key: the vendor's official key URL first (survives key rotation), the vendored copy as fallback
+  if [[ -n "$keypath" ]]; then
+    vendored="$DOTFILES/keyrings/$(basename "$keypath")"
+    keyurl_file="$DOTFILES/repos/$base.keyurl"
+    tmp=$(mktemp)
+    if [[ -f "$keyurl_file" ]] && fetch "$(cat "$keyurl_file")" "$tmp" && gpg --show-keys "$tmp" >/dev/null 2>&1; then
+      # .asc paths take armored keys as-is; .gpg paths need binary (dearmor only if armored)
+      if [[ "$keypath" == *.asc ]] || ! grep -q -- '-----BEGIN PGP' "$tmp"; then
+        run sudo install -m 0644 "$tmp" "$keypath"
       else
-        fail "repo $base: could not fetch signing key"; rm -f "$tmp"; continue
+        run sudo gpg --dearmor --yes -o "$keypath" "$tmp"; run sudo chmod 0644 "$keypath"
       fi
-      rm -f "$tmp"
+    elif [[ -f "$vendored" ]]; then
+      [[ -f "$keyurl_file" ]] && warn "repo $base: key URL unreachable, using vendored key"
+      run sudo install -m 0644 "$vendored" "$keypath"
     else
-      fail "repo $base: no key for $keypath"; continue
+      fail "repo $base: no signing key available for $keypath"; rm -f "$tmp"; continue
     fi
+    rm -f "$tmp"
   fi
 
   if [[ "$DRY_RUN" == 1 ]]; then
